@@ -1,7 +1,7 @@
-MiniHost 1.0.1 ties the app into TorusApps.com.
+MiniHost 1.0.3.
 
-- Check for updates (Settings, About) now reads the signed catalogue on TorusApps.com, only when you tap it; when a newer version is out it says Update available and opens the MiniHost page (nothing downloads in the app).
-- More apps now opens torusapps.com in the browser; the list of apps inside MiniHost and its bundled icons are gone.
-- Settings, About now has Website, Privacy policy and Email links to torusapps.com.
+- Storage limits and safer backups. Set a storage limit for each folder, back up personal folders with encryption and restore them safely.
+- Shared bandwidth settings for the server, stronger account controls, recovery codes and 24-hour monitoring.
+- Optional fingerprint or screen-lock sign-in for the administrator.
 
 Installs over the earlier version and keeps everything.
